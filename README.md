@@ -42,9 +42,10 @@ A premium, high-performance portfolio website built with modern frontend technol
 ---
 
 ## Live Demo
-https://hooriashujaat098.github.io/Olivia-s-Portfolio/
+https://hooriashujaat098.github.io/olivia-portfolio/
 
 ---
 
 *Designed and Developed by Hooria Shujaat.*
+
 
